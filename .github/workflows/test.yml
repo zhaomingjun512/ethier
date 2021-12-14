@@ -41,9 +41,3 @@ jobs:
 
       - name: Run tests
         run: npm run testverbose
-
-      - name: Check solidity code style
-        run: npx prettier '**/*.sol' --check
-
-      - name: Check go code style
-        run: test -z $(gofmt -l .)
